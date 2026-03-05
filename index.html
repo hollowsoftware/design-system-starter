@@ -1,0 +1,14 @@
+{
+  "name": "design-system-starter",
+  "version": "1.0.0",
+  "description": "Design system with tokens, Tailwind config, dark theme and animations",
+  "license": "MIT",
+  "scripts": {
+    "build": "tailwindcss -i ./tokens/tokens.css -o ./public/tailwind.css",
+    "watch": "tailwindcss -i ./tokens/tokens.css -o ./public/tailwind.css --watch",
+    "dev": "npx serve . --port 3000"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}

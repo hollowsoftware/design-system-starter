@@ -1,0 +1,175 @@
+/* ============================================
+   DESIGN SYSTEM TOKENS
+   design-system-starter · v1.0.0
+   ============================================ */
+
+:root {
+  /* ── Color Primitives ─────────────────── */
+  --black-950: #050505;
+  --black-900: #0a0a0a;
+  --black-800: #111111;
+  --black-700: #1a1a1a;
+  --black-600: #222222;
+  --black-500: #2e2e2e;
+
+  --gray-900: #3a3a3a;
+  --gray-800: #4a4a4a;
+  --gray-700: #5e5e5e;
+  --gray-600: #737373;
+  --gray-500: #8a8a8a;
+  --gray-400: #a3a3a3;
+  --gray-300: #c2c2c2;
+  --gray-200: #d9d9d9;
+  --gray-100: #ebebeb;
+  --gray-50:  #f5f5f5;
+
+  --white-950: #ffffff;
+  --white-900: #fafafa;
+  --white-800: #f2f2f2;
+
+  /* ── Semantic Color Tokens ─────────────── */
+
+  /* Background */
+  --color-bg:           var(--black-950);
+  --color-bg-subtle:    var(--black-900);
+  --color-bg-elevated:  var(--black-800);
+  --color-bg-overlay:   var(--black-700);
+  --color-bg-hover:     var(--black-600);
+
+  /* Border */
+  --color-border:       rgba(255,255,255,0.08);
+  --color-border-hover: rgba(255,255,255,0.16);
+  --color-border-focus: rgba(255,255,255,0.32);
+
+  /* Text */
+  --color-text:         var(--white-950);
+  --color-text-secondary: var(--gray-400);
+  --color-text-muted:   var(--gray-600);
+  --color-text-inverse: var(--black-950);
+
+  /* Accent */
+  --color-accent:       var(--white-950);
+  --color-accent-hover: var(--gray-200);
+
+  /* Status */
+  --color-success:      #4ade80;
+  --color-warning:      #fbbf24;
+  --color-error:        #f87171;
+  --color-info:         #60a5fa;
+
+  /* ── Typography ───────────────────────── */
+  --font-display: 'Playfair Display', 'Georgia', serif;
+  --font-body:    'DM Sans', 'Helvetica Neue', sans-serif;
+  --font-mono:    'JetBrains Mono', 'Fira Code', monospace;
+
+  --text-xs:   0.75rem;    /* 12px */
+  --text-sm:   0.875rem;   /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-md:   1.125rem;   /* 18px */
+  --text-lg:   1.25rem;    /* 20px */
+  --text-xl:   1.5rem;     /* 24px */
+  --text-2xl:  2rem;       /* 32px */
+  --text-3xl:  2.5rem;     /* 40px */
+  --text-4xl:  3.5rem;     /* 56px */
+  --text-5xl:  5rem;       /* 80px */
+  --text-6xl:  7rem;       /* 112px */
+
+  --font-light:   300;
+  --font-regular: 400;
+  --font-medium:  500;
+  --font-semibold:600;
+  --font-bold:    700;
+
+  --leading-tight:  1.1;
+  --leading-snug:   1.3;
+  --leading-normal: 1.5;
+  --leading-loose:  1.75;
+
+  --tracking-tight:  -0.04em;
+  --tracking-snug:   -0.02em;
+  --tracking-normal: 0em;
+  --tracking-wide:   0.05em;
+  --tracking-wider:  0.1em;
+  --tracking-widest: 0.2em;
+
+  /* ── Spacing ──────────────────────────── */
+  --space-px:  1px;
+  --space-0-5: 0.125rem;  /*  2px */
+  --space-1:   0.25rem;   /*  4px */
+  --space-1-5: 0.375rem;  /*  6px */
+  --space-2:   0.5rem;    /*  8px */
+  --space-3:   0.75rem;   /* 12px */
+  --space-4:   1rem;      /* 16px */
+  --space-5:   1.25rem;   /* 20px */
+  --space-6:   1.5rem;    /* 24px */
+  --space-8:   2rem;      /* 32px */
+  --space-10:  2.5rem;    /* 40px */
+  --space-12:  3rem;      /* 48px */
+  --space-16:  4rem;      /* 64px */
+  --space-20:  5rem;      /* 80px */
+  --space-24:  6rem;      /* 96px */
+  --space-32:  8rem;      /* 128px */
+
+  /* ── Border Radius ────────────────────── */
+  --radius-none: 0;
+  --radius-sm:   4px;
+  --radius-md:   8px;
+  --radius-lg:   12px;
+  --radius-xl:   16px;
+  --radius-2xl:  24px;
+  --radius-full: 9999px;
+
+  /* ── Shadows ──────────────────────────── */
+  --shadow-sm:  0 1px 2px rgba(0,0,0,0.5);
+  --shadow-md:  0 4px 16px rgba(0,0,0,0.6);
+  --shadow-lg:  0 8px 32px rgba(0,0,0,0.7);
+  --shadow-xl:  0 16px 64px rgba(0,0,0,0.8);
+  --shadow-glow-white: 0 0 24px rgba(255,255,255,0.06);
+
+  /* ── Transitions ──────────────────────── */
+  --duration-fast:   120ms;
+  --duration-base:   200ms;
+  --duration-slow:   350ms;
+  --duration-slower: 600ms;
+
+  --ease-default: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-in:      cubic-bezier(0.4, 0, 1, 1);
+  --ease-out:     cubic-bezier(0, 0, 0.2, 1);
+  --ease-spring:  cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-smooth:  cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+  /* ── Z-index ──────────────────────────── */
+  --z-base:    0;
+  --z-raised:  10;
+  --z-overlay: 100;
+  --z-modal:   200;
+  --z-toast:   300;
+  --z-top:     400;
+}
+
+/* ── Light Theme Override ─────────────────── */
+[data-theme="light"] {
+  --color-bg:           var(--white-900);
+  --color-bg-subtle:    var(--white-800);
+  --color-bg-elevated:  var(--gray-50);
+  --color-bg-overlay:   var(--gray-100);
+  --color-bg-hover:     var(--gray-200);
+
+  --color-border:       rgba(0,0,0,0.08);
+  --color-border-hover: rgba(0,0,0,0.16);
+  --color-border-focus: rgba(0,0,0,0.32);
+
+  --color-text:           var(--black-900);
+  --color-text-secondary: var(--gray-700);
+  --color-text-muted:     var(--gray-500);
+  --color-text-inverse:   var(--white-950);
+
+  --color-accent:       var(--black-900);
+  --color-accent-hover: var(--black-700);
+
+  --shadow-sm:  0 1px 2px rgba(0,0,0,0.08);
+  --shadow-md:  0 4px 16px rgba(0,0,0,0.12);
+  --shadow-lg:  0 8px 32px rgba(0,0,0,0.16);
+  --shadow-xl:  0 16px 64px rgba(0,0,0,0.2);
+  --shadow-glow-white: 0 0 24px rgba(0,0,0,0.04);
+}
